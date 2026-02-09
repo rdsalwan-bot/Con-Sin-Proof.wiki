@@ -10,9 +10,9 @@ A lightweight record-integrity workflow that uses SHA-256 hashing to identify a 
 Con-Sin is not legal advice and does not guarantee admissibility or outcomes. It is a technical integrity layer intended to improve accountability and verifiability in paper-heavy systems.
 
 ## Start here
-- Quickstart
-- Minimum Certification (paste-ready text)
-- Hashing Tools
-- Court Filing Workflow
-- Service Workflow
-- FAQ / Objections
+- [[Quickstart]]
+- [[Minimum Certification]]
+- [[Hashing Tools]]
+- [[Court Filing Workflow]]
+- [[Service Workflow]]
+- [[FAQ / Objections]]
