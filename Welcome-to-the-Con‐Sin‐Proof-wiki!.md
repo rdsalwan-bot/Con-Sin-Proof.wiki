@@ -1,4 +1,4 @@
-Welcome to the Con-Sin-Proof wiki!
+
 # Con-Sin Proof Protocol Wiki
 
 This wiki provides operational guides and quick references for applying the Con-Sin Proof Protocol in real filings and submissions.
