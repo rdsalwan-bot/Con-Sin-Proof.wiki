@@ -1,7 +1,5 @@
 # Hashing Tools (SHA-256)
 
-In **Codex / GitHub Codespaces**, the terminal is typically a **Linux environment**, so the Linux commands below (`sha256sum`, `stat`) work as-is.
-
 > Not legal advice.
 
 ---
