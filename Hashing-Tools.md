@@ -20,44 +20,73 @@
 ### SHA-256
 ```bash
 sha256sum "FILE.pdf"
+```
 
-Byte size
+### Byte size
+```bash
 stat -c%s "FILE.pdf"
+```
 
-One-line (bytes + SHA-256)
+### One-line (bytes + SHA-256)
+```bash
 printf "bytes=%s sha256=%s\n" "$(stat -c%s "FILE.pdf")" "$(sha256sum "FILE.pdf" | awk '{print $1}')"
+```
+
+---
 
 ## Windows (built-in)
 
-### Option 1 — certutil (recommended minimum)
+### Option 1 — `certutil` (recommended minimum)
+```bat
 certutil -hashfile "FILE.pdf" SHA256
+```
 
-### Option 2 — PowerShell Get-FileHash
+### Option 2 — PowerShell `Get-FileHash`
+```powershell
 Get-FileHash -Algorithm SHA256 "FILE.pdf"
+```
 
-### Byte size (built-in)
+### Byte size (PowerShell)
+```powershell
 (Get-Item "FILE.pdf").Length
+```
+
+---
 
 ## macOS (built-in)
 
-### shasum
+### `shasum`
+```bash
 shasum -a 256 "FILE.pdf"
+```
 
 ### Byte size
+```bash
 stat -f%z "FILE.pdf"
+```
+
+---
 
 ## Linux (built-in)
 
-sha256sum
+### `sha256sum`
+```bash
 sha256sum "FILE.pdf"
+```
 
 ### Byte size
+```bash
 stat -c%s "FILE.pdf"
+```
+
+---
 
 ## Cross-platform (common)
 
 ### OpenSSL
+```bash
 openssl dgst -sha256 "FILE.pdf"
+```
 
 ---
 
@@ -99,6 +128,3 @@ Minimum Con-Sin log fields:
 2. Compute again with a different tool (or on a second machine).
 3. Confirm: **digest matches** and **byte size matches**.
 4. Only then sign the Certificate (see [[Minimum Certification]]).
-
-::contentReference[oaicite:0]{index=0}
-
